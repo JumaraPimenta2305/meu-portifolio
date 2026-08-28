@@ -34,14 +34,15 @@ header nav ul li a {
 /*seção*/
 section {
     max-width: 900px;
-    padding: 20px;
-    margin: 10px auto;
+    padding: 30px;
+    margin: 20px auto;
+    background-color: #ffffff;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
 }
 section h2 {
     text-align: center;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 section article {
     margin-bottom: 15px;
@@ -62,6 +63,9 @@ section article a{
 }
 section article a:hover {
     background-color:  blue;
+}
+section p {
+    margin-bottom: 15px;
 }
 footer {
     color: #838285;
