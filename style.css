@@ -6,16 +6,22 @@
 body {
     background-color: #e6e4e4;
     color: #10001f;
-    font-size: 24px;
+    font-size: 16px;
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
 }
 header {
-    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 20px;
     text-align: center;
 }
 header h1 {
     margin-top: 10px;
+}
+header nav ul {
+    list-style: none;
+    margin-top: 15px;
 }
 header nav ul li{
     display: inline;
@@ -27,6 +33,7 @@ header nav ul li a {
 }
 /*seção*/
 section {
+    max-width: 900px;
     padding: 20px;
     margin: 10px auto;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
@@ -40,14 +47,21 @@ section article {
     margin-bottom: 15px;
     padding: 10px;
     border: 1px solid #ddd;
+    border-radius: 10px;
     border-radius: 10px;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 section article a{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
     text-decoration: none;
     font-weight: bold;
+    border-radius: 5px;
+    background-color: #10001f;
+    color: white;
 }
 section article a:hover {
-color: blue;
+    background-color:  blue;
 }
 footer {
     color: #838285;
