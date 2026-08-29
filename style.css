@@ -58,7 +58,7 @@ section article {
     padding: 10px;
     border: 1px solid #ddd;
     border-radius: 10px;
-    border-radius: 10px;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 section article a{
     display: inline-block;
